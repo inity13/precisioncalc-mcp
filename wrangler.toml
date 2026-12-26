@@ -9,7 +9,7 @@ id = "73ecdeb30d944f18bb6e906752de3b71"
 
 [vars]
 PRECISIONCALC_BASE_URL = "https://precisioncalc-mcp.pages.dev"
-PRICE_STARTER = "price_1U2qEXI051HaG0hDG5NfLpSt"
+PRICE_STARTER = "price_1UqvC9I051HaG0hDNLr8d5r8"
 PRICE_PRO = "price_1U2qEZI051HaG0hDM8SZu8O5"
 FREE_DAILY = "15"
 STARTER_DAILY = "5000"
