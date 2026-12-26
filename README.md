@@ -1,5 +1,7 @@
 # PrecisionCalc MCP
 
+[![Listed on Serverdex](https://img.shields.io/badge/Serverdex-listed-blue)](https://serverdex.io/server/io-github-inity13-precisioncalc-mcp)
+
 A deterministic **Model Context Protocol (MCP)** server that gives LLM agents
 reliable, **high-precision business, finance, and operational calculations**.
 
